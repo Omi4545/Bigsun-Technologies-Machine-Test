@@ -1,0 +1,27 @@
+﻿@model List<BookMVC.Models.MemberBorrowedViewModel>
+
+<h2>Borrowed Books</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>BorrowId</th>
+            <th>BookId</th>
+            <th>Title</th>
+            <th>BorrowDate</th>
+            <th>DueDate</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var r in Model)
+        {
+            <tr>
+                <td>@r.BorrowId</td>
+                <td>@r.BookId</td>
+                <td>@r.Title</td>
+                <td>@r.BorrowDate.ToString("dd/MM/yyyy")</td>
+                <td>@r.DueDate.ToString("dd/MM/yyyy")</td>
+            </tr>
+        }
+    </tbody>
+</table>

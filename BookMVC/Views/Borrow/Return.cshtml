@@ -1,0 +1,25 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@{
+    ViewData["Title"] = "Return Book";
+}
+<h2>Return Book</h2>
+
+<form method="post">
+    <div class="mb-3">
+        <label>Borrow Id</label>
+        <input name="borrowId" class="form-control" required />
+    </div>
+
+    <button class="btn btn-warning">Return</button>
+</form>
+
+<div class="text-danger">
+    @foreach (var m in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+    {
+        <div>@m.ErrorMessage</div>
+    }
+</div>

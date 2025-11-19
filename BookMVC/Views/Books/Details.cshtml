@@ -1,0 +1,17 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model BookMVC.Models.Book
+
+<h2>Book Details</h2>
+
+<p><strong>Title:</strong> @Model.Title</p>
+<p><strong>Author:</strong> @Model.Author</p>
+<p><strong>ISBN:</strong> @Model.ISBN</p>
+<p><strong>Year:</strong> @Model.PublishedYear</p>
+<p><strong>Available Copies:</strong> @Model.AvailableCopies</p>
+
+<a href="/Books/Edit/@Model.BookId" class="btn btn-warning">Edit</a>
+<a href="/Books" class="btn btn-secondary">Back</a>
